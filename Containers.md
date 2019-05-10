@@ -170,7 +170,7 @@ user@host:postgresql$ docker exec -it postgres psql -U sa -W -d master
 
 ## Camunda Server
 
-### 1. How to run a CamundaServer instance from master branch of [repository](https://github.com/VXDS-DEV-TOOLS/CamundaServer)?
+### 1. How to run a CamundaServer instance?
 
 Change directory to relocate into container folder:
 
@@ -187,7 +187,7 @@ user@host:camunda-server$ docker-compose build
 Up container (without output):
 
 ```console
-user@host:camunda-server$ docker-compose up -d camunda-server-master
+user@host:camunda-server$ docker-compose up -d camunda-server
 ```
 
 Down container:
