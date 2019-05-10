@@ -154,14 +154,14 @@ First of all, down running container and remove data volume:
 
 ```console
 user@host:postgresql$ docker-compose down
-user@host:postgresql$ docker volume rm postgresql_postgresql-data
+user@host:postgresql$ docker volume rm postgres_postgres-data
 ```
 
 After that, you can up container again.
 
 ### 3. How to launch console application?
 
-First of all, up `postgresql` container. After that, execute command to launch `psql`.
+First of all, up `postgres` container. After that, execute command to launch `psql`.
 
 ```console
 user@host:postgresql$ docker-compose up
