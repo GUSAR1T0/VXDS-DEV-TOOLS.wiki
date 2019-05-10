@@ -120,6 +120,54 @@ user@host:mssql$ docker volume rm mssql_mssql-data
 
 After that, you can up container again.
 
+## PostgreSQL
+
+### 1. How to run a PostgreSQL instance?
+
+Change directory to relocate into container folder:
+
+```console
+user@host:Containers$ cd postgresql
+```
+
+Build container if it's needed:
+
+```console
+user@host:postgresql$ docker-compose build
+```
+
+Up container (without output):
+
+```console
+user@host:postgresql$ docker-compose up -d
+```
+
+Down container:
+
+```console
+user@host:postgresql$ docker-compose down
+```
+
+### 2. How to reset data storage?
+
+First of all, down running container and remove data volume:
+
+```console
+user@host:postgresql$ docker-compose down
+user@host:postgresql$ docker volume rm postgresql_postgresql-data
+```
+
+After that, you can up container again.
+
+### 3. How to launch console application?
+
+First of all, up `postgresql` container. After that, execute command to launch `psql`.
+
+```console
+user@host:postgresql$ docker-compose up
+user@host:postgresql$ docker exec -it postgres psql -U sa -W -d master
+```
+
 ## Camunda Server
 
 ### 1. How to run a CamundaServer instance from master branch of [repository](https://github.com/VXDS-DEV-TOOLS/CamundaServer)?
