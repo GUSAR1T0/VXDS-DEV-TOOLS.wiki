@@ -1,0 +1,1 @@
+- Resolve '@' issue (for JB apps) - <path to JS project>/node_modules/@vue/cli-service/webpack.config.js
