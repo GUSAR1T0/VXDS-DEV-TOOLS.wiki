@@ -1,1 +1,1 @@
-- Resolve '@' issue (for JB apps) - `<path to JS project>/node_modules/@vue/cli-service/webpack.config.js`
+- Resolve '@' issue (for JB apps) - set up webpack configuration file as `<path to JS project>/node_modules/@vue/cli-service/webpack.config.js` in **Préférences** -> **Languages & Frameworks** -> **JavaScript** -> **Webpack**
