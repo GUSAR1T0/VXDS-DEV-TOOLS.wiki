@@ -4,9 +4,10 @@ This page contains links on useful articles that is helpful for projects.
 
 ## Agile
 
-- [Про что важно не забыть, когда внедряешь Agile в крупной компании](https://habr.com/ru/post/448846/) <sup>RU</sup>
-- [Agile в суете: коллективный дизайн спасёт мир](https://vc.ru/design/65859-agile-v-suete-kollektivnyy-dizayn-spaset-mir) <sup>RU</sup>
+- [Habr: Про что важно не забыть, когда внедряешь Agile в крупной компании](https://habr.com/ru/post/448846/) <sup>RU</sup>
+- [VC.ru: Agile в суете: коллективный дизайн спасёт мир](https://vc.ru/design/65859-agile-v-suete-kollektivnyy-dizayn-spaset-mir) <sup>RU</sup>
 - [Agile mindset как драйвер компании. Опыт Beeline и советы agile-коуча Левона Гончарова](https://kaktus.media/doc/390800_agile_mindset_kak_drayver_kompanii._opyt_beeline_i_sovety_agile_koycha_levona_goncharova.html) <sup>RU</sup>
+- [Habr: Кризис Agile. Что делать?](https://habr.com/ru/post/457266/) <sup>RU</sup>
 
 ***
 
@@ -34,9 +35,9 @@ This page contains links on useful articles that is helpful for projects.
 
 ### CI
 
-- [Процесс разработки и тестирования с Docker и Gitlab CI](https://habr.com/ru/post/449742/) <sup>RU</sup>
-- [.NET Core на Linux, DevOps на коне](https://habr.com/ru/company/oleg-bunin/blog/448496/) <sup>RU</sup>
-- [AWS: Автоматическое развёртывание Vue.js-приложений](https://tproger.ru/translations/vue-auto-deploy/amp/) <sup>RU</sup>
+- [Habr: Процесс разработки и тестирования с Docker и Gitlab CI](https://habr.com/ru/post/449742/) <sup>RU</sup>
+- [Habr: .NET Core на Linux, DevOps на коне](https://habr.com/ru/company/oleg-bunin/blog/448496/) <sup>RU</sup>
+- [TProger: AWS: Автоматическое развёртывание Vue.js-приложений](https://tproger.ru/translations/vue-auto-deploy/amp/) <sup>RU</sup>
 
 ### NuGet
 
@@ -49,8 +50,8 @@ This page contains links on useful articles that is helpful for projects.
 
 ### General
 
-- [После блокнота: освой инструменты frontend разработчика](https://proglib.io/p/frontend-tools/) <sup>RU</sup>
-- [PWA — это просто](https://habr.com/ru/post/418923/) <sup>RU</sup>
+- [Proglib: После блокнота: освой инструменты frontend разработчика](https://proglib.io/p/frontend-tools/) <sup>RU</sup>
+- [Habr: PWA — это просто](https://habr.com/ru/post/418923/) <sup>RU</sup>
 
 ### HTML + CSS
 
@@ -74,7 +75,7 @@ This page contains links on useful articles that is helpful for projects.
 - [Medium: Build full stack web apps with MEVN Stack (Part 1/2)](https://medium.com/@anaida07/mevn-stack-application-part-1-3a27b61dcae0)
 - [Medium: Build full stack web apps with MEVN Stack (Part 2/2)](https://medium.com/@anaida07/mevn-stack-application-part-2-2-9ebcf8a22753)
 - [Writing multiple Vue components in a single file](https://codewithhugo.com/writing-multiple-vue-components-in-a-single-file/#using-vue-component-and-a-template)
-- [GitHub: FortAwesome/vue-fontawesome | How to setup and work with?](https://github.com/FortAwesome/vue-fontawesome/blob/master/README.md)
+- [GitHub Repo: FortAwesome/vue-fontawesome | How to setup and work with?](https://github.com/FortAwesome/vue-fontawesome/blob/master/README.md)
 - [Medium: How to build a Single Page Application using Vue.js, Vuex, Vuetify, and Firebase](https://medium.freecodecamp.org/how-to-build-a-single-page-application-using-vue-js-vuex-vuetify-and-firebase-838b40721a07)
 - [Habr: Подключение Google reCAPTCHA на Vue и валидация ответа на сервере](https://habr.com/ru/post/443370/) <sup>RU</sup>
 - [Habr: Валидация форм во Vue.js](https://habr.com/ru/company/constanta/blog/444900/) <sup>RU</sup>
@@ -95,8 +96,8 @@ This page contains links on useful articles that is helpful for projects.
 ### GraphQL + TypeGraphQL
 
 - [GraphQL: Getting Started With GraphQL.js](https://graphql.org/graphql-js/)
-- [TypeGraphQL: Modern framework for GraphQL API in Node.js](https://19majkel94.github.io/type-graphql/)
-- [Книга «GraphQL: язык запросов для современных веб-приложений»](https://habr.com/ru/company/piter/blog/441194/) <sup>RU</sup>
+- [GitHub Repo: TypeGraphQL, Modern framework for GraphQL API in Node.js](https://19majkel94.github.io/type-graphql/)
+- [Habr: Книга «GraphQL: язык запросов для современных веб-приложений»](https://habr.com/ru/company/piter/blog/441194/) <sup>RU</sup>
 
 ### Camunda
 
@@ -108,4 +109,4 @@ This page contains links on useful articles that is helpful for projects.
 ### Database
 
 - [Microsoft | SQL Docs: SqlPackage.exe](https://docs.microsoft.com/en-us/sql/tools/sqlpackage?view=sql-server-2017)
-- [От CREATE до JOIN: введение в SQL + шпаргалка](https://proglib.io/p/sql-cheat-sheet/) <sup>RU</sup>
+- [Proglib: От CREATE до JOIN: введение в SQL + шпаргалка](https://proglib.io/p/sql-cheat-sheet/) <sup>RU</sup>
