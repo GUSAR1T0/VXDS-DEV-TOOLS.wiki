@@ -4,3 +4,7 @@
 1. `npm run serve -- --port 3000`
 2. `PORT=3000 npm run serve`
 3. `vue.config.js` -> `devServer: { port: 3000 }`
+
+- Namespaces / packages:
+1. `store.vxdesign.devtools` - Java
+2. `VXDesign.Store.DevTools` - C#
