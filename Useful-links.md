@@ -92,6 +92,7 @@ This page contains links on useful articles that is helpful for projects.
 - [Medium: ASP.NET Core Vue template with custom configuration using CLI 3.0](https://medium.com/software-ateliers/asp-net-core-vue-template-with-custom-configuration-using-cli-3-0-8288e18ae80b)
 - [David Yardy PE, MCSD.NET: Vue App and MVC Routing w/Visual Studio ASP.NET Core](https://www.davidyardy.com/blog/vue-app-and-mvc-routing-wvisual-studio-aspnet-core/)
 - [Building Single Page Applications on ASP.NET Core 2.2](https://www.codingflow.net/building-single-page-applications-on-asp-net-core-2-2/)
+- [Get started with NSwag and ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-nswag?view=aspnetcore-2.2&tabs=visual-studio)
 
 ### GraphQL + TypeGraphQL
 
