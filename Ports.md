@@ -1,7 +1,8 @@
-| Index | Application              | Port  |
-| :---: | :----------------------- | :---: |
-| 1     | MongoDB                  | 27017 |
-| 2     | Mongo Express            | 9501  |
-| 3     | Microsoft SQL Server     | 1433  |
-| 4     | VXDS-DEV-TOOLS Portal    | 8080  |
-| 5     | VXDS-DEV-TOOLS Camunda   | 9201  |
+| Index | Application                    | Port                              |
+| :---: | :----------------------------- | :-------------------------------- |
+| 1     | MongoDB                        | 27017                             |
+| 2     | Mongo Express                  | 9501                              |
+| 3     | Microsoft SQL Server           | 1433                              |
+| 4     | VXDS-DEV-TOOLS Unified Portal  | **HTTP**: 9001<br>**HTTPS**: 9000 |
+| 5     | VXDS-DEV-TOOLS Camunda Server  | **HTTP**: 9201                    |
+| 6     | VXDS-DEV-TOOLS Syrinx          | **HTTP**: 9301<br>**HTTPS**: 9300 |
