@@ -94,7 +94,7 @@ This page contains links on useful articles that is helpful for projects.
 - [Building Single Page Applications on ASP.NET Core 2.2](https://www.codingflow.net/building-single-page-applications-on-asp-net-core-2-2/)
 - [Get started with NSwag and ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-nswag?view=aspnetcore-2.2&tabs=visual-studio)
 - [C# + JWT-токены](https://metanit.com/sharp/aspnet5/23.7.php) <sup>RU</sup>
-- [JWT Authentication using C#](https://medium.com/@mmoshikoo/jwt-authentication-using-c-54e0c71f21b0)
+- [Medium: JWT Authentication using C#](https://medium.com/@mmoshikoo/jwt-authentication-using-c-54e0c71f21b0)
 
 ### GraphQL + TypeGraphQL
 
