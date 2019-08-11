@@ -80,6 +80,8 @@ This page contains links on useful articles that is helpful for projects.
 - [Habr: Подключение Google reCAPTCHA на Vue и валидация ответа на сервере](https://habr.com/ru/post/443370/) <sup>RU</sup>
 - [Habr: Валидация форм во Vue.js](https://habr.com/ru/company/constanta/blog/444900/) <sup>RU</sup>
 - [Medium: How to create, publish and use your own VueJS Component library on NPM using @vue/cli 3.0](https://medium.com/justfrontendthings/how-to-create-and-publish-your-own-vuejs-component-library-on-npm-using-vue-cli-28e60943eed3)
+- [Vue.js JWT Patterns](https://alligator.io/vuejs/vue-jwt-patterns/)
+- [Authentication Best Practices for Vue](https://blog.sqreen.com/authentication-best-practices-vue/)
 
 ***
 
@@ -96,6 +98,7 @@ This page contains links on useful articles that is helpful for projects.
 - [C# + JWT-токены](https://metanit.com/sharp/aspnet5/23.7.php) <sup>RU</sup>
 - [Medium: JWT Authentication using C#](https://medium.com/@mmoshikoo/jwt-authentication-using-c-54e0c71f21b0)
 - [JWT (JSON Web Token) Authentication In ASP.NET Core](https://www.c-sharpcorner.com/article/jwt-json-web-token-authentication-in-asp-net-core/)
+- [Refresh Tokens in ASP.NET Core Web Api](https://www.blinkingcaret.com/2018/05/30/refresh-tokens-in-asp-net-core-web-api/)
 
 ### GraphQL + TypeGraphQL
 
