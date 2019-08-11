@@ -95,6 +95,7 @@ This page contains links on useful articles that is helpful for projects.
 - [Get started with NSwag and ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-nswag?view=aspnetcore-2.2&tabs=visual-studio)
 - [C# + JWT-токены](https://metanit.com/sharp/aspnet5/23.7.php) <sup>RU</sup>
 - [Medium: JWT Authentication using C#](https://medium.com/@mmoshikoo/jwt-authentication-using-c-54e0c71f21b0)
+- [JWT (JSON Web Token) Authentication In ASP.NET Core](https://www.c-sharpcorner.com/article/jwt-json-web-token-authentication-in-asp-net-core/)
 
 ### GraphQL + TypeGraphQL
 
