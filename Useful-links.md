@@ -99,6 +99,7 @@ This page contains links on useful articles that is helpful for projects.
 - [Medium: JWT Authentication using C#](https://medium.com/@mmoshikoo/jwt-authentication-using-c-54e0c71f21b0)
 - [JWT (JSON Web Token) Authentication In ASP.NET Core](https://www.c-sharpcorner.com/article/jwt-json-web-token-authentication-in-asp-net-core/)
 - [Refresh Tokens in ASP.NET Core Web Api](https://www.blinkingcaret.com/2018/05/30/refresh-tokens-in-asp-net-core-web-api/)
+- [Microsoft: Create a web API with ASP.NET Core and MongoDB](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mongo-app?view=aspnetcore-2.2&tabs=visual-studio)
 
 ### GraphQL + TypeGraphQL
 
@@ -115,5 +116,5 @@ This page contains links on useful articles that is helpful for projects.
 
 ### Database
 
-- [Microsoft | SQL Docs: SqlPackage.exe](https://docs.microsoft.com/en-us/sql/tools/sqlpackage?view=sql-server-2017)
+- [Microsoft: SQL Docs: SqlPackage.exe](https://docs.microsoft.com/en-us/sql/tools/sqlpackage?view=sql-server-2017)
 - [Proglib: От CREATE до JOIN: введение в SQL + шпаргалка](https://proglib.io/p/sql-cheat-sheet/) <sup>RU</sup>
