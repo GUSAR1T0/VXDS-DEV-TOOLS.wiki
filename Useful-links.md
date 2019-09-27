@@ -102,6 +102,7 @@ This page contains links on useful articles that is helpful for projects.
 - [Refresh Tokens in ASP.NET Core Web Api](https://www.blinkingcaret.com/2018/05/30/refresh-tokens-in-asp-net-core-web-api/)
 - [Microsoft: Create a web API with ASP.NET Core and MongoDB](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mongo-app?view=aspnetcore-2.2&tabs=visual-studio)
 - [Getting Started With Entity Framework Core - Console](https://www.learnentityframeworkcore.com/walkthroughs/console-application)
+- [appsettings.json in .NET Core Console App](https://blog.bitscry.com/2017/05/30/appsettings-json-in-net-core-console-app/)
 
 ### GraphQL + TypeGraphQL
 
