@@ -103,6 +103,7 @@ This page contains links on useful articles that is helpful for projects.
 - [Microsoft: Create a web API with ASP.NET Core and MongoDB](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mongo-app?view=aspnetcore-2.2&tabs=visual-studio)
 - [Getting Started With Entity Framework Core - Console](https://www.learnentityframeworkcore.com/walkthroughs/console-application)
 - [appsettings.json in .NET Core Console App](https://blog.bitscry.com/2017/05/30/appsettings-json-in-net-core-console-app/)
+- [Безопасный способ обмена JWT в ASP.NET Core + SPA](https://habr.com/ru/post/468401/) <sup>RU</sup>
 
 ### GraphQL + TypeGraphQL
 
