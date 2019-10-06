@@ -8,3 +8,5 @@
 - Namespaces / packages:
 1. `store.vxdesign.devtools` - Java
 2. `VXDesign.Store.DevTools` - C#
+
+- Skip ESLINT warnings: `// eslint-disable-next-line no-unused-vars`
