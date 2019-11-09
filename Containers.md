@@ -26,7 +26,7 @@ user@host:some_folder$ docker-compose up -d
 # with output and use required service
 user@host:some_folder$ docker-compose up <service>
 
-# without output use required service
+# without output and use required service
 user@host:some_folder$ docker-compose up -d <service>
 ```
 
