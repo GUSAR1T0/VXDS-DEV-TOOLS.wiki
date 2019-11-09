@@ -1,4 +1,4 @@
-## Colors for UI
+## Colors
 
 The following list of types is based on Element UI color characteristics:
 
@@ -16,7 +16,3 @@ The following fonts are used in the project:
 
 - [Didact Gothic from Google Fonts](https://fonts.google.com/specimen/Didact+Gothic)
 - Avenir
-
-## Icon
-
-> TBD
