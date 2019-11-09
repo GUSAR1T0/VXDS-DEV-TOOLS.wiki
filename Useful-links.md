@@ -105,6 +105,8 @@ This page contains links on useful articles that is helpful for projects.
 - [Getting Started With Entity Framework Core - Console](https://www.learnentityframeworkcore.com/walkthroughs/console-application)
 - [appsettings.json in .NET Core Console App](https://blog.bitscry.com/2017/05/30/appsettings-json-in-net-core-console-app/)
 - [Безопасный способ обмена JWT в ASP.NET Core + SPA](https://habr.com/ru/post/468401/) <sup>RU</sup>
+- [Microsoft: Migrate from ASP.NET Core 2.2 to 3.0](https://docs.microsoft.com/en-us/aspnet/core/migration/22-to-30?view=aspnetcore-3.0&tabs=visual-studio)
+- [Microsoft: Tutorial: Express your design intent more clearly with nullable and non-nullable reference types](https://docs.microsoft.com/ru-ru/dotnet/csharp/tutorials/nullable-reference-types)
 
 ### GraphQL + TypeGraphQL
 
