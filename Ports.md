@@ -6,5 +6,5 @@
 | 4     | Mongo Express                  | Database Client     | 9611                              |
 | 5     | pgadmin                        | Database Client     | **w/ Camunda**: 9621              |
 | 6     | VXDS-DEV-TOOLS Unified Portal  | Web Application     | **HTTPS**: 9000, **HTTP**: 9001   |
-| 7     | VXDS-DEV-TOOLS Camunda Server  | Web Application     | **HTTP**: 9201                    |
+| 7     | VXDS-DEV-TOOLS Camunda Server  | Web Application     | **HTTP**: 9221                    |
 | 8     | VXDS-DEV-TOOLS Syrinx          | API Application     | **HTTPS**: 9300, **HTTP**: 9301   |
