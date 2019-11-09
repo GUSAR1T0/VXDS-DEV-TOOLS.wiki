@@ -1,203 +1,93 @@
 ## Preparation
 
-Before to begin, you should clone the repository of VXDESIGN.STORE: Development Tools - [Containers](https://github.com/GUSAR1T0/VXDS-DEV-TOOLS/tree/master/Containers) and install [Docker](https://www.docker.com/).
+Before to begin, you should clone the repository of VXDESIGN.STORE: Development Tools — [Containers](https://github.com/GUSAR1T0/VXDS-DEV-TOOLS/tree/master/Containers) and install [Docker](https://www.docker.com/).
+
+## Docker in general points
+
+### 1. How to build a container?
+
+```console
+# with cache
+user@host:some_folder$ docker-compose build
+
+# without cache
+user@host:some_folder$ docker-compose build --no-cache
+```
+
+### 2. How to run a container?
+
+```console
+# with output
+user@host:some_folder$ docker-compose up
+
+# without output
+user@host:some_folder$ docker-compose up -d
+
+# with output and use required service
+user@host:some_folder$ docker-compose up <service>
+
+# without output use required service
+user@host:some_folder$ docker-compose up -d <service>
+```
+
+### 3. How to stop a container?
+
+```console
+user@host:some_folder$ docker-compose down
+```
+
+### 4. How to clear a container volume?
+
+```console
+# list of volumes
+user@host:some_folder$ docker volume ls
+
+# remove a volume
+user@host:some_folder$ docker volume rm <volume>
+```
+
+## Microsoft SQL Server (MSSQL)
+
+It is a base of the system for data storage. See above [how to work with the container](#docker-in-general-points).
 
 ## MongoDB
 
-### 1. How to run a MongoDB instance without Mongo Express?
+It is a base of the system for logs storage. See above [how to work with the container](#docker-in-general-points).
 
-Change directory to relocate into container folder:
+### 1. How to run Mongo Shell?
 
-```console
-user@host:Containers$ cd mongodb
-```
-
-Build container if it's needed:
-
-```console
-user@host:mongodb$ docker-compose build
-```
-
-Up container (without output):
-
-```console
-user@host:mongodb$ docker-compose up -d mongodb
-```
-
-Down container:
-
-```console
-user@host:mongodb$ docker-compose down
-```
-
-### 2. How to run a MongoDB instance with Mongo Express?
-
-Change directory to relocate into container folder:
-
-```console
-user@host:Containers$ cd mongodb
-```
-
-Build container if it's needed:
-
-```console
-user@host:mongodb$ docker-compose build
-```
-
-Up containers (without output):
-
-```console
-user@host:mongodb$ docker-compose up -d
-```
-
-Down container:
-
-```console
-user@host:mongodb$ docker-compose down
-```
-
-### 3. How to run Mongo Shell?
-
-When step _[1](#1-how-to-run-a-mongodb-instance-without-mongo-express)_ or _[2](#2-how-to-run-a-mongodb-instance-with-mongo-express)_ is performed, you can run a special shell for MongoDB:
+When running step is performed, you can run a special shell for MongoDB:
 
 ```console
 user@host:mongodb$ docker exec -t -i mongodb mongo
 ```
 
-### 4. How to run Mongo Express?
+### 2. How to run Mongo Express?
 
-When step _[2](#2-how-to-run-a-mongodb-instance-with-mongo-express)_ is performed, you can open link via browser to watch and configure DB data:
+When running step is performed, you can open link via browser to watch and manage DB data:
 
-> http://localhost:9501
+> http://localhost:9611
 
-### 5. How to reset data storage?
+## Camunda Server (with PostgreSQL and pgadmin)
 
-First of all, down running container and remove data volume:
+It is a base of the system for asynchronous operation execution. See above [how to work with the container](#docker-in-general-points).
 
-```console
-user@host:mongodb$ docker-compose down
-user@host:mongodb$ docker volume rm mongodb_mongo-data
-```
+### 1. How to launch PostgreSQL console application?
 
-After that, you can up container again.
-
-## Microsoft SQL Server (MSSQL)
-
-### 1. How to run a MSSQL instance?
-
-Change directory to relocate into container folder:
+When Camunda is ready after step _[1](#1-how-to-run-a-camunda-server-instance-with-postgresql-db-server-and-pgadmin)_, you can execute command to launch `psql`.
 
 ```console
-user@host:Containers$ cd mssql
+user@host:camunda-server$ docker exec -it postgres-camunda psql -U sa -W -d master
 ```
 
-Build container if it's needed:
+### 2. How to launch pgadmin?
 
-```console
-user@host:mssql$ docker-compose build
-```
+When Camunda is ready after step _[1](#1-how-to-run-a-camunda-server-instance-with-postgresql-db-server-and-pgadmin)_, you can open link via browser to manage DB data:
 
-Up container (without output):
+> http://localhost:9621
 
-```console
-user@host:mssql$ docker-compose up -d
-```
+### 3. How to open Camunda Cockpit?
 
-Down container:
+When Camunda is ready after step _[1](#1-how-to-run-a-camunda-server-instance-with-postgresql-db-server-and-pgadmin)_, you can open link via browser to watch and work with BPMN flows:
 
-```console
-user@host:mssql$ docker-compose down
-```
-
-### 2. How to reset data storage?
-
-First of all, down running container and remove data volume:
-
-```console
-user@host:mssql$ docker-compose down
-user@host:mssql$ docker volume rm mssql_mssql-data
-```
-
-After that, you can up container again.
-
-## PostgreSQL
-
-### 1. How to run a PostgreSQL instance?
-
-Change directory to relocate into container folder:
-
-```console
-user@host:Containers$ cd postgresql
-```
-
-Build container if it's needed:
-
-```console
-user@host:postgresql$ docker-compose build
-```
-
-Up container (without output):
-
-```console
-user@host:postgresql$ docker-compose up -d
-```
-
-Down container:
-
-```console
-user@host:postgresql$ docker-compose down
-```
-
-### 2. How to reset data storage?
-
-First of all, down running container and remove data volume:
-
-```console
-user@host:postgresql$ docker-compose down
-user@host:postgresql$ docker volume rm postgres_postgres-data
-```
-
-After that, you can up container again.
-
-### 3. How to launch console application?
-
-First of all, up `postgres` container. After that, execute command to launch `psql`.
-
-```console
-user@host:postgresql$ docker-compose up
-user@host:postgresql$ docker exec -it postgres psql -U sa -W -d master
-```
-
-## Camunda Server
-
-### 1. How to run a CamundaServer instance?
-
-Change directory to relocate into container folder:
-
-```console
-user@host:Containers$ cd camunda-server
-```
-
-Build container if it's needed:
-
-```console
-user@host:camunda-server$ docker-compose build
-```
-
-Up container (without output):
-
-```console
-user@host:camunda-server$ docker-compose up -d camunda-server
-```
-
-Down container:
-
-```console
-user@host:camunda-server$ docker-compose down
-```
-
-### 2. How to open Camunda Web page?
-
-When Camunda is ready after step _[1](#1-how-to-run-a-camundaserver-instance-from-master-branch-of-repository)_, you can open link via browser to watch and work with BPMN flows:
-
-> http://localhost:9201
+> http://localhost:9221
