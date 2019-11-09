@@ -79,7 +79,7 @@ When running step is performed, you can open link via browser to watch and manag
 
 ## Camunda Server (with PostgreSQL and pgadmin)
 
-It is a base of the system for asynchronous operation execution. See above [how to work with the container](#docker-in-general-points).
+It is a base of the system for asynchronous operations execution. See above [how to work with the container](#docker-in-general-points).
 
 ### 1. How to launch PostgreSQL Shell?
 
