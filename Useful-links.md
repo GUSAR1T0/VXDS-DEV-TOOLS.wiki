@@ -58,6 +58,7 @@ This page contains links on useful articles that is helpful for projects.
 - [HTML Color Codes](https://htmlcolorcodes.com/)
 - [Tilda Colors: Gradients](https://tilda.cc/colors/#gradients)
 - [Font Awesome 5, Free icon pack](https://fontawesome.com/icons?d=gallery&m=free)
+- [COOLORS: The super fast color schemes generator!](https://coolors.co/)
 
 ### TypeScript
 
