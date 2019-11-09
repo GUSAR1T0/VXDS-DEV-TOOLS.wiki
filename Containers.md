@@ -50,6 +50,15 @@ user@host:some_folder$ docker volume rm <volume>
 
 It is a base of the system for data storage. See above [how to work with the container](#docker-in-general-points).
 
+### 1. How to run MSSQL Shell?
+
+When running step is performed, you can run a special shell for MSSQL:
+
+```console
+user@host:mongodb$ docker exec -it mssql "bash"
+container:bash$ /opt/mssql-tools/bin/sqlcmd -S localhost -U <user> -P "<password>"
+```
+
 ## MongoDB
 
 It is a base of the system for logs storage. See above [how to work with the container](#docker-in-general-points).
@@ -59,7 +68,7 @@ It is a base of the system for logs storage. See above [how to work with the con
 When running step is performed, you can run a special shell for MongoDB:
 
 ```console
-user@host:mongodb$ docker exec -t -i mongodb mongo
+user@host:mongodb$ docker exec -it mongodb mongo
 ```
 
 ### 2. How to run Mongo Express?
@@ -72,9 +81,9 @@ When running step is performed, you can open link via browser to watch and manag
 
 It is a base of the system for asynchronous operation execution. See above [how to work with the container](#docker-in-general-points).
 
-### 1. How to launch PostgreSQL console application?
+### 1. How to launch PostgreSQL Shell?
 
-When Camunda is ready after step _[1](#1-how-to-run-a-camunda-server-instance-with-postgresql-db-server-and-pgadmin)_, you can execute command to launch `psql`.
+When running step is performed, you can run a special shell for PostgreSQL.
 
 ```console
 user@host:camunda-server$ docker exec -it postgres-camunda psql -U sa -W -d master
@@ -82,12 +91,12 @@ user@host:camunda-server$ docker exec -it postgres-camunda psql -U sa -W -d mast
 
 ### 2. How to launch pgadmin?
 
-When Camunda is ready after step _[1](#1-how-to-run-a-camunda-server-instance-with-postgresql-db-server-and-pgadmin)_, you can open link via browser to manage DB data:
+When running step is performed, you can open link via browser to manage DB data:
 
 > http://localhost:9621
 
 ### 3. How to open Camunda Cockpit?
 
-When Camunda is ready after step _[1](#1-how-to-run-a-camunda-server-instance-with-postgresql-db-server-and-pgadmin)_, you can open link via browser to watch and work with BPMN flows:
+When running step is performed you can open link via browser to watch and work with BPMN flows:
 
 > http://localhost:9221
