@@ -8,6 +8,8 @@ This page contains links on useful articles that is helpful for projects.
 - [VC.ru: Agile в суете: коллективный дизайн спасёт мир](https://vc.ru/design/65859-agile-v-suete-kollektivnyy-dizayn-spaset-mir) <sup>RU</sup>
 - [Agile mindset как драйвер компании. Опыт Beeline и советы agile-коуча Левона Гончарова](https://kaktus.media/doc/390800_agile_mindset_kak_drayver_kompanii._opyt_beeline_i_sovety_agile_koycha_levona_goncharova.html) <sup>RU</sup>
 - [Habr: Кризис Agile. Что делать?](https://habr.com/ru/post/457266/) <sup>RU</sup>
+- [Subway Map to Agile Practices](https://www.agilealliance.org/agile101/subway-map-to-agile-practices/)
+- [Atlassian: The Agile Coach](https://www.atlassian.com/agile)
 
 ***
 
