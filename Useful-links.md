@@ -109,6 +109,7 @@ This page contains links on useful articles that is helpful for projects.
 - [Безопасный способ обмена JWT в ASP.NET Core + SPA](https://habr.com/ru/post/468401/) <sup>RU</sup>
 - [Microsoft: Migrate from ASP.NET Core 2.2 to 3.0](https://docs.microsoft.com/en-us/aspnet/core/migration/22-to-30?view=aspnetcore-3.0&tabs=visual-studio)
 - [Microsoft: Tutorial: Express your design intent more clearly with nullable and non-nullable reference types](https://docs.microsoft.com/ru-ru/dotnet/csharp/tutorials/nullable-reference-types)
+- [.NET сексуален и вам следует знать об этом!](https://medium.com/clean-code-channel/net-is-sexy-1b4e40f9014) <sup>RU</sup>
 
 ### GraphQL + TypeGraphQL
 
